@@ -1,0 +1,6 @@
+{
+  "name": "Kartu Remi 4D",
+  "description": "Game kartu Remi (Rummy) 4 pemain yang futuristik dengan tampilan rendering 3D/4D interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
